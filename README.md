@@ -64,5 +64,104 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Otto Pilot is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://otto-pilot.io/
+Otto Pilot provides AI‑powered sales automation software that helps revenue teams find prospects, run multi‑channel outreach campaigns, and manage conversations across email, LinkedIn, X (Twitter), Instagram, WhatsApp and calls. Built by former sellers, the platform combines signal agents that monitor company news, hiring events and funding rounds with customizable playbooks, enabling teams to prioritize leads, personalize outreach, and track engagement in a unified inbox. Otto Pilot offers tiered pricing for startups to enterprises, integrates with popular CRMs, and emphasizes human‑in‑the‑loop control to ensure compliance and relevance.
+
+**Areas:** Company · AI · Sales Automation · Lead Generation · Multi-Channel Outreach
+
+## Otto Pilot on APIs.io
+
+Everything profiled for Otto Pilot is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/otto-pilot-io/](https://apis.io/providers/otto-pilot-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Otto Pilot API](https://apis.io/apis/otto-pilot-io/otto-pilot-api/) — Otto Pilot provides AI‑powered sales automation software with an API for managing prospects and outreach.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Otto Pilot Domain Security](https://apis.io/security/otto-pilot-io/otto-pilot-io-domain-security/)
+- [Otto Pilot Trust Center](https://apis.io/security/otto-pilot-io/otto-pilot-io-trust-center/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Otto Pilot Plans Pricing](https://apis.io/plans/otto-pilot-io/otto-pilot-io-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://otto-pilot.io/)
+- [Pricing](https://otto-pilot.io/pricing/)
+- [Sign up](https://otto-pilot.io/signup/)
+- [Blog](https://otto-pilot.io/blog/)
+- [Security](https://otto-pilot.io/security/)
+- [Compliance](https://otto-pilot.io/security/)
+- [Terms of service](https://otto-pilot.io/terms/)
+- [Privacy policy](https://otto-pilot.io/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 22.9** — emerging · rubric 0.30.0 · scored 2026-12-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 2.4 |
+| Access clarity | 71.9 |
+
+**Agent readiness 0.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/otto-pilot-io/](https://apis.io/providers/otto-pilot-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Otto Pilot: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/otto-pilot-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
